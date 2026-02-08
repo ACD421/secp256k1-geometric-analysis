@@ -1,0 +1,29 @@
+# ULTIMATE FIBER STRUCTURE REPORT
+Generated: 2025-07-07 16:53:40
+
+## CONFIGURATION:
+- Operations tested: add_n/128, add_n/256, add_n/512, add_n/1024, add_n/65536, double, triple, times_5, half
+- Max steps per orbit: 1,000,000
+- Total experiments: 90
+
+## ORBIT CLOSURE:
+- Closed orbits found: 0
+- Open orbits: 90
+
+## CYCLE LENGTHS:
+
+## FIBER STRUCTURE:
+- Total fiber changes: 69806505
+- Operations that escape fibers:
+  - add_n/512: 9999990 escapes
+  - add_n/1024: 9999990 escapes
+  - add_n/65536: 9999990 escapes
+  - double: 9960417 escapes
+  - triple: 9948003 escapes
+  - times_5: 9937281 escapes
+  - half: 9960834 escapes
+
+## KEY DISCOVERIES:
+- ✅ Some operations CAN escape fibers!
+- ✅ Inter-fiber travel is possible!
+- ❌ No orbits closed even in 1 million steps!

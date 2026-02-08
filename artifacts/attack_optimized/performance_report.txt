@@ -1,0 +1,15 @@
+
+# PARALLEL ATTACK ANALYSIS REPORT
+Generated: 2025-07-07 16:28:25
+Performance: 30 CPU threads utilized
+
+## RESULTS SUMMARY:
+- Attack pairs tested: 144
+- Successful paths found: 0
+- Average distance reduction: 46.8 bits
+- Orbit structures analyzed: 1000
+
+## PERFORMANCE:
+- Numba JIT: Enabled
+- GMP Arithmetic: Enabled
+- CPU Threads: 30/32

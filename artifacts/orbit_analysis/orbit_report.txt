@@ -1,0 +1,9 @@
+# DEEP ORBIT STRUCTURE REPORT
+Generated: 2025-07-07 16:44:47
+
+## SUMMARY:
+- Keys analyzed: 50
+- Closed orbits found: 0
+- Open orbits (>50k steps): 50
+
+## ORBIT STATISTICS:
