@@ -1,0 +1,9 @@
+{
+  "num_curves": 9,
+  "targets_per_curve": 30,
+  "rounds_per_curve": 200,
+  "trajectory_dimensions": 18,
+  "ec_point_dimensions": 23,
+  "total_trajectory_points": 3037,
+  "total_ec_points": 276700
+}

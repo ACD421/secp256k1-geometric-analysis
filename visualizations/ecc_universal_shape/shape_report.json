@@ -1,0 +1,107 @@
+{
+  "universal_convergence_distance": {
+    "mean": 63.0,
+    "std": 0.8246211251235326,
+    "min": 62.0,
+    "max": 64.0,
+    "variance_across_curves": 0.8246211251235326
+  },
+  "universal_dimension": {
+    "mean": 10.071756851163633,
+    "std": 1.1395226007234214,
+    "fractional": 0.07175685116363262,
+    "variance_across_curves": 1.1395226007234214
+  },
+  "shape_classification": {
+    "strange_attractor": 0.0,
+    "fractal_fiber_bundle": 0.0,
+    "torus": 1.0,
+    "hypersphere": 0.0,
+    "calabi_yau": 0.0,
+    "random": 0.0
+  },
+  "universal_properties": {
+    "has_attractor": false,
+    "is_smooth": false,
+    "is_fractal": false,
+    "has_universal_structure": true
+  },
+  "curve_summary": [
+    {
+      "curve": "secp256k1",
+      "convergence": {
+        "mean_final_distance": 64.0,
+        "std_final_distance": 2.0976176963403033,
+        "mean_convergence_rate": 3.784126984126984,
+        "mean_rounds": 22.4
+      },
+      "geometry": {
+        "mean_dimension": 9.066276504790034,
+        "mean_correlation": 0.4800978820322605,
+        "mean_clustering": 0.1705263157894737
+      },
+      "trajectory": {
+        "smooth_percentage": 0.0,
+        "attractor_percentage": 0.2,
+        "cyclic_percentage": 1.0
+      }
+    },
+    {
+      "curve": "P-256",
+      "convergence": {
+        "mean_final_distance": 62.4,
+        "std_final_distance": 3.006659275674582,
+        "mean_convergence_rate": 3.2234920634920634,
+        "mean_rounds": 22.0
+      },
+      "geometry": {
+        "mean_dimension": 11.095970725333752,
+        "mean_correlation": 0.272066552146463,
+        "mean_clustering": 0.24
+      },
+      "trajectory": {
+        "smooth_percentage": 0.2,
+        "attractor_percentage": 0.0,
+        "cyclic_percentage": 1.0
+      }
+    },
+    {
+      "curve": "P-521",
+      "convergence": {
+        "mean_final_distance": 62.0,
+        "std_final_distance": 1.0954451150103321,
+        "mean_convergence_rate": 2.5277777777777777,
+        "mean_rounds": 23.8
+      },
+      "geometry": {
+        "mean_dimension": 8.810617989253938,
+        "mean_correlation": 0.4015492500913127,
+        "mean_clustering": 0.18526315789473685
+      },
+      "trajectory": {
+        "smooth_percentage": 0.0,
+        "attractor_percentage": 0.2,
+        "cyclic_percentage": 1.0
+      }
+    },
+    {
+      "curve": "secp256k1_sha3",
+      "convergence": {
+        "mean_final_distance": 63.6,
+        "std_final_distance": 1.7435595774162693,
+        "mean_convergence_rate": 3.067777777777778,
+        "mean_rounds": 22.0
+      },
+      "geometry": {
+        "mean_dimension": 11.314162185276805,
+        "mean_correlation": 0.290104718909632,
+        "mean_clustering": 0.2168421052631579
+      },
+      "trajectory": {
+        "smooth_percentage": 0.0,
+        "attractor_percentage": 0.0,
+        "cyclic_percentage": 1.0
+      }
+    }
+  ]
+}
