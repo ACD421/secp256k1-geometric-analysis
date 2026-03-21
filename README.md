@@ -1,63 +1,44 @@
+<div align="center">
+
 # secp256k1 Geometric Analysis
 
-**Author:** Andrew Dorman ([Hollow Point Labs](https://github.com/ACD421))
+### Topological Exploration of Elliptic Curve Cryptography
 
-Topological and geometric exploration of elliptic curve cryptography. This repository investigates the hidden geometric structure of secp256k1 through torus mappings, fiber bundles, manifold embeddings, quadratic twists, and deep pattern analysis.
+**Torus mapping | Orbit analysis | Geometric structure of secp256k1**
 
-The unifying thesis: **Information is Geometry.** The same principle that drives the SGM-Substrate AI research applies here -- if elliptic curve points live on a geometric object, then the structure of that object constrains (and potentially reveals) the relationships between points.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-## Structure
+</div>
 
-### `torus/` -- Torus Topology
+## Overview
 
-| File | Description |
-|------|-------------|
-| `ecc_torus_topology.py` | Geodesics, Villarceau circles, and the hidden structure of secp256k1 mapped onto a torus. |
+Deep mathematical exploration of the geometric and topological properties of the secp256k1 elliptic curve used in Bitcoin and Ethereum. Same **information-as-geometry** principle that drives [SGM-Substrate](https://github.com/ACD421/sgm-substrate).
 
-### `fiber/` -- Fiber Bundle Analysis
+## Research Areas
 
-| File | Description |
-|------|-------------|
-| `fiber_structure_deep.py` | Deep fiber structure analysis: comprehensive investigation of exploitable patterns in fiber bundle projections. |
-| `fiber_structure_ultimate.py` | Ultimate fiber structure analysis: exhaustive testing of trapped orbit structure. |
+### Torus Mapping
+The secp256k1 curve over a finite field maps onto a torus, revealing periodic structure in the discrete logarithm problem.
 
-### `manifold/` -- Manifold Geometry
+### Orbit Analysis
+Cycle detection, orbit length statistics, and point distribution in scalar multiplication sequences.
 
-| File | Description |
-|------|-------------|
-| `manifold_geometry_9d.py` | 9-dimensional manifold embedding using MDS, Isomap, LLE, spectral embedding, t-SNE, PCA, kernel PCA, ICA, and truncated SVD. |
+### Geometric Structure
+Point distribution patterns, symmetry analysis, and algebraic-geometric connections.
 
-### `twist/` -- Quadratic Twist Analysis
+## Motivation
 
-| File | Description |
-|------|-------------|
-| `quadratic_twist_analysis.py` | Quadratic twist of secp256k1. Factorization n = a^2 + b^2, Gaussian integer analysis, twist curve properties. |
+This bridges cryptography and AI: the geometric structure of secp256k1 informs security analysis, and the same geometric thinking is the core principle of SGM-Substrate.
 
-### `patterns/` -- Deep Pattern Analysis
+## Related
 
-| File | Description |
-|------|-------------|
-| `secp256k1_deep_analyzer.py` | Deep mathematical analysis searching for potential ECC structural patterns through comprehensive mathematical methods. |
-| `hash160_pattern_hunter.py` | Hash160 pattern hunting: statistical analysis of RIPEMD160(SHA256(pubkey)) output distributions. |
-| `ecc_bit_entropy_analysis.py` | Bit-level entropy analysis of ECC point coordinates. Julia-set-inspired iteration maps. |
-| `chaos_dna_cracker.py` | Chaos theory and DNA-inspired encoding applied to secp256k1 point analysis. |
-| `root_cause_detector.py` | Root cause detection: searching for structural anomalies in secp256k1 generator point relationships. |
-| `crt_fermat_analysis.py` | CRT (Chinese Remainder Theorem) and Fermat factorization applied to secp256k1 group order analysis. |
+- [QRTB](https://github.com/ACD421/qrtb) -- Post-quantum blockchain (what comes after secp256k1)
+- [secp256k1-ga-variants](https://github.com/ACD421/secp256k1-ga-variants) -- Genetic algorithm approaches
+- [bitcoin-puzzle-solvers](https://github.com/ACD421/bitcoin-puzzle-solvers) -- Challenge puzzle analysis
 
-### `visualizations/` -- Generated Plots and Data
+## Author
 
-| Directory | Description |
-|-----------|-------------|
-| `torus_mapping/` | Torus topology visualizations: fundamental domain, geodesic attacks, manifold test, comprehensive torus mapping. |
-| `ecc_true_shape/` | True shape of secp256k1: 3D views, projection grids, dimensionality analysis, point clouds, interconnections, shape fingerprints. |
-| `ecc_universal_shape/` | Universal properties: 3D trajectories, convergence comparison, dimensionality analysis, shape classification. |
-
-## Dependencies
-
-```bash
-pip install numpy matplotlib scipy scikit-learn
-```
+**Andrew C. Dorman** -- [Hollow Point Labs](https://github.com/ACD421)
 
 ## License
 
-MIT License. See [LICENSE](LICENSE) for details.
+MIT
